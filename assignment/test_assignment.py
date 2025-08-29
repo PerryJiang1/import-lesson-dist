@@ -41,3 +41,5 @@ class TestImport(unittest.TestCase):
     @weight(1)
     def test_import_5(self):
         self.assertEqual(oh_my, "Oh my!")
+
+
